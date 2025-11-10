@@ -1,0 +1,149 @@
+
+#root {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1a1a1a;
+  color: #ffffffde;
+  line-height: 1.5;
+}
+
+
+.weather-container {
+  background-color: #242424;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  max-width: 450px;
+  margin: 0 auto;
+  transition: transform 0.3s ease-in-out;
+}
+
+.weather-container:hover {
+  transform: translateY(-5px);
+}
+
+.weather-container.error {
+  color: #ff6b6b;
+  border: 1px solid #ff6b6b;
+}
+
+
+.weather-header h1 {
+  font-size: 2.2em;
+  margin-bottom: 5px;
+  color: #646cff;
+}
+
+.last-updated {
+  font-size: 0.9em;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+
+.weather-main {
+  border-bottom: 1px solid #333;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.temperature-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.weather-icon {
+  width: 90px;
+  height: auto;
+}
+
+.temp-values {
+  text-align: left;
+}
+
+.current-temp {
+  font-size: 4em;
+  font-weight: bold;
+  line-height: 1;
+  display: block;
+}
+
+.condition-text {
+  font-size: 1.2em;
+  color: #bbb;
+  display: block;
+}
+
+.feels-like {
+  margin-top: 10px;
+  font-style: italic;
+  color: #aaa;
+}
+
+
+.weather-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #333;
+  margin-bottom: 20px;
+}
+
+.detail-item {
+  text-align: left;
+  font-size: 1em;
+  padding: 5px 0;
+}
+
+.detail-item strong {
+  color: #646cff;
+  display: inline-block;
+  min-width: 80px; 
+}
+
+
+.air-quality h3 {
+  font-size: 1.4em;
+  color: #00bcd4;
+  margin-bottom: 10px;
+}
+
+.aqi-scores {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 15px;
+}
+
+.aqi-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.aqi-index {
+  font-size: 1.8em;
+  font-weight: bold;
+  padding: 5px 15px;
+  border-radius: 8px;
+  margin-top: 5px;
+  color: #1a1a1a;
+}
+
+.aqi-1, .aqi-2 { background-color: #00e400; } 
+.aqi-3, .aqi-4 { background-color: #ff0; } 
+.aqi-5, .aqi-6 { background-color: #ff7e00; } 
+.aqi-7, .aqi-8 { background-color: #ff0000; } 
+
+.aqi-components {
+  font-size: 0.9em;
+  color: #aaa;
+}
